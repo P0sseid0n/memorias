@@ -1,4 +1,4 @@
-import memorias from './memoriasService'
+import memorias from './memorias.service'
 
 export default {
 	memorias,

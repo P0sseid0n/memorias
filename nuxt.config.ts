@@ -9,13 +9,18 @@ export default defineNuxtConfig({
 		},
 	},
 
+	ssr: true,
+
 	modules: ['@nuxt/ui'],
 	css: ['~/assets/css/main.css'],
+
+	icon: {
+		serverBundle: 'local',
+	},
 
 	ui: {
 		colorMode: false,
 	},
-
 	runtimeConfig: {
 		public: {
 			baseURL: process.env.BASE_URL,
